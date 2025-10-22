@@ -1,0 +1,40 @@
+{
+  "cli": {
+    "version": ">= 16.3.2",
+    "appVersionSource": "remote"
+  },
+  "build": {
+    "development": {
+      "withoutCredentials": true,
+      "channel": "development",
+      "environment": "development",
+      "android": {
+        "buildType": "apk",
+        "image": "latest"
+      }
+    },
+    "preview": {
+      "distribution": "internal"
+    },
+    "production": {
+      "android": {
+        "buildType": "app-bundle",
+        "autoIncrement": true
+      }
+    }
+  },
+  "submit": {
+    "production": {
+      "android": {
+        "serviceAccountKeyPath": "./ServiceAccountSplitEase.json",
+        "track": "internal"
+      }
+    },
+    "development": {
+      "android": {
+        "serviceAccountKeyPath": "./ServiceAccountSplitEase.json",
+        "track": "internal"
+      }
+    }
+  }
+}

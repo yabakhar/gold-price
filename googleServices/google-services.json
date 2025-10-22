@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "735104541210",
+    "project_id": "goldprice-001",
+    "storage_bucket": "goldprice-001.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:735104541210:android:36ac6a750c7616b024e7a3",
+        "android_client_info": {
+          "package_name": "com.yabakhar.goldprice"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDeJ8c9TvyLKyPZTPpkZTtlWCw-eS2ssDw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
